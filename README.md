@@ -14,9 +14,9 @@
 
 ### About Me
 
-Senior Computer Engineering student at Ankara Yildirim Beyazit University, graduating in June 2027.
+Senior Computer Engineering student graduating in June 2027.
 
-Currently a research intern in the neuro.AI team at **CNRS CerCo** in Toulouse, supervised by [**Dr. Rufin VanRullen**](https://scholar.google.com/citations?user=1pwyaYgAAAAJ). I work on multimodal Global Workspace representation learning, training models on data collected from Atari Pong.
+Currently a doing graduation project with neuro.AI team at **CNRS CerCo**, supervised by [**Dr. Rufin VanRullen**](https://scholar.google.com/citations?user=1pwyaYgAAAAJ). I work on multimodal Global Workspace representation learning, training models on data collected from robotic simulation.
 
 I've worked on **AI/ML for 3 years** and on **backend development for about 1 year**. My projects are mostly models that run outside a notebook: computer vision on a UAV, an LLM on a hospital's server, an API that real users call.
 
