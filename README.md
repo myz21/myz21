@@ -18,8 +18,7 @@ Senior Computer Engineering student graduating in June 2027.
 
 Currently a doing graduation project with neuro.AI team at **CNRS CerCo**, supervised by [**Dr. Rufin VanRullen**](https://scholar.google.com/citations?user=1pwyaYgAAAAJ). I work on multimodal Global Workspace representation learning, training models on data collected from robotic simulation.
 
-I've worked on AI/ML for 3 years and on backend development for about 1 year, and I like building models that run outside a notebook.
-
+I've been learning AI/ML for 3 years and backend development for about 1 year, mostly by building things. I keep entering competitions and hackathons to push myself into new areas.
 </td>
 <td width="50%" valign="top">
 
